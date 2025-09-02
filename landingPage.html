@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login To academy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cssColors.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital@0;1&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="nav">
+        <h2>TradeCraft</h2>
+        <ul>
+            <li>Sign Up</li>
+        </ul>
+    </header>
+    <main class="landingPage">
+        <div class="quote">
+            <h1><span id="element"></span></h1>
+        </div>
+
+        <div class="form">
+
+            <form action="#">
+                <h2>Login</h2>
+
+                <div>
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" placeholder="Enter username" required>
+                </div>
+
+                <div>
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob" required>
+                </div>
+
+                <div>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" placeholder="Enter password" required>
+                </div>
+
+                <div class="button">
+                    <input type="submit" value="Log in">
+                </div>
+
+            </form>
+        </div>
+    </main>
+    
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings:
+                [
+                    'Cut your losses short and let your winners run.<br><i>— Jesse Livermore</i>',
+                    'The market is never wrong, but opinions often are.<br><i>— Jesse Livermore</i>',
+                    'The goal of a successful trader is to make the best trades. Money is secondary.<br><i>— Alexander Elder</i>',
+                    'The market is a device for transferring money from the impatient to the patient.<br><i>— Warren Buffett</i>',
+                    'Losing is not my enemy. Fear of losing is my enemy.<br><i>— Rafael Nadal</i>',
+                    'Risk comes from not knowing what you are doing.<br><i>— Warren Buffett</i>',
+                    'Amateurs want to be right. Professionals want to make money.<br><i>— Anonymous</i>',
+                    'In trading, it’s not about being right or wrong, but about managing money.<br><i>— George Soros</i>',
+                    'Trading doesn’t just reveal your character, it also builds it if you stay in the game long enough.<br><i>— Yvan Byeajee</i>',
+                    'An investor without investment objectives is like a traveler without a destination.<br><i>— Ralph Seger</i>',
+                    'Don’t blindly follow someone, follow the market and try to hear what it is telling you.<br><i>— Jaymin Shah</i>','Opportunities come infrequently. When it rains gold, put out the bucket, not the thimble.<br><i>— Warren Buffett</i>',
+                    'Throughout my financial career, I have continually witnessed examples of other people that I have known being ruined by a failure to respect risk.<br><i>— James Simons</i>',
+                    'The goal of a successful trader is to make the best trades. Money is secondary.<br><i>— Alexander Elder</i>',
+                    'The four most dangerous words in investing are: This time it’s different.<br><i>— Sir John Templeton</i>',
+                    'The trend is your friend until the end when it bends.<br><i>— Ed Seykota</i>',
+                    'Markets are never wrong, only opinions are.<br><i>— Jesse Livermore</i>',
+                    'Good traders manage the downside; they don’t worry about the upside.<br><i>— Mark Minervini</i>',
+                    'Letting losses run is the most serious mistake made by most investors.<br><i>— William O’Neil</i>',
+                    'Money is made by sitting, not trading.<br><i>— Jesse Livermore</i>',
+                    'Do not be embarrassed by your failures, learn from them and start again.<br><i>— Richard Branson</i>',
+                    'An investment in knowledge pays the best interest.<br><i>— Benjamin Franklin</i>',
+                    'The stock market is filled with individuals who know the price of everything, but the value of nothing.<br><i>— Philip Fisher</i>',
+                    'The most important thing in trading is discipline, not intelligence.<br><i>— Mark Douglas</i>',
+                    'Trade what you see, not what you think.<br><i>— Anonymous</i>',
+                    'A good trader watches his capital as carefully as a professional soldier watches his ammunition.<br><i>— Gérard De Villiers</i>',
+                    'Never invest in a business you cannot understand.<br><i>— Warren Buffett</i>',
+                    'Losers average losers.<br><i>— Paul Tudor Jones</i>'
+                ]
+            ,
+            typeSpeed: 30,
+        });
+    </script>
+
+</body>
+
+</html>

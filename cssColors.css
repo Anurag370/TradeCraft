@@ -1,0 +1,65 @@
+:root {
+  /* hsl (fallback color) */
+  --bg-dark: hsl(222 100% 2%);
+  --bg: hsl(214 79% 5%);
+  --bg-light: hsl(210 52% 9%);
+  --text: hsl(211 100% 97%);
+  --text-muted: hsl(211 45% 71%);
+  --highlight: hsl(211 29% 40%);
+  --border: hsl(210 39% 29%);
+  --border-muted: hsl(210 58% 18%);
+  --primary: hsl(210 77% 72%);
+  --primary-dark: hsl(210 77% 60%);
+  --secondary: hsl(32 61% 63%);
+  --danger: hsl(9 31% 65%);
+  --warning: hsl(52 22% 56%);
+  --success: hsl(147 21% 58%);
+  --info: hsl(217 34% 65%);
+  /* oklch */
+  --bg-dark: oklch(0.1 0.03 250);
+  --bg: oklch(0.15 0.03 250);
+  --bg-light: oklch(0.2 0.03 250);
+  --text: oklch(0.96 0.06 250);
+  --text-muted: oklch(0.76 0.06 250);
+  --highlight: oklch(0.5 0.06 250);
+  --border: oklch(0.4 0.06 250);
+  --border-muted: oklch(0.3 0.06 250);
+  --primary: oklch(0.76 0.1 250);
+  --secondary: oklch(0.76 0.1 70);
+  --danger: oklch(0.7 0.06 30);
+  --warning: oklch(0.7 0.06 100);
+  --success: oklch(0.7 0.06 160);
+  --info: oklch(0.7 0.06 260);
+}
+body.light {
+  /* hsl (fallback color) */
+  --bg-dark: hsl(211 72% 91%);
+  --bg: hsl(211 100% 96%);
+  --bg-light: hsl(211 100% 100%);
+  --text: hsl(218 100% 6%);
+  --text-muted: hsl(210 39% 29%);
+  --highlight: hsl(211 100% 100%);
+  --border: hsl(211 25% 52%);
+  --border-muted: hsl(211 35% 64%);
+  --primary: hsl(208 74% 28%);
+  --secondary: hsl(38 100% 17%);
+  --danger: hsl(9 25% 41%);
+  --warning: hsl(51 29% 33%);
+  --success: hsl(148 24% 35%);
+  --info: hsl(217 26% 42%);
+  /* oklch */
+  --bg-dark: oklch(0.92 0.03 250);
+  --bg: oklch(0.96 0.03 250);
+  --bg-light: oklch(1 0.03 250);
+  --text: oklch(0.15 0.06 250);
+  --text-muted: oklch(0.4 0.06 250);
+  --highlight: oklch(1 0.06 250);
+  --border: oklch(0.6 0.06 250);
+  --border-muted: oklch(0.7 0.06 250);
+  --primary: oklch(0.4 0.1 250);
+  --secondary: oklch(0.4 0.1 70);
+  --danger: oklch(0.5 0.06 30);
+  --warning: oklch(0.5 0.06 100);
+  --success: oklch(0.5 0.06 160);
+  --info: oklch(0.5 0.06 260);
+}
